@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: 
+
+User-agent: Googlebot
+Allow: /
+
+# Sitemaps
+Sitemap: https://ujjwaldhakal.com/sitemap.xml

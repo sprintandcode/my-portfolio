@@ -18,6 +18,30 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
+## Environment Setup
+
+This project requires a GitHub Personal Access Token to fetch your contribution calendar.
+
+1. Copy `.env.example` to `.env.local`:
+   ```bash
+   cp .env.example .env.local
+   ```
+
+2. Generate a GitHub Personal Access Token:
+   - Go to [GitHub Settings → Personal Access Tokens](https://github.com/settings/tokens)
+   - Click "Generate new token (classic)"
+   - Select the `read:user` scope
+   - Copy your token
+
+3. Paste your token into `.env.local`:
+   ```
+   GITHUB_TOKEN=your_token_here
+   ```
+
+4. Restart the development server for changes to take effect.
+
+**Note:** `.env.local` is added to `.gitignore` and will never be committed to version control.
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More
